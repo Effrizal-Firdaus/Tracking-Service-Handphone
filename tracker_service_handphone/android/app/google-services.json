@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "439308554821",
+    "project_id": "tracking-service-handphone",
+    "storage_bucket": "tracking-service-handphone.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:439308554821:android:4f83b5466932ff4ec5c92c",
+        "android_client_info": {
+          "package_name": "com.example.tracker_service_handphone"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDxWMc5cLhI6uk-FI2EeQEOy0kEkJwuYk4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

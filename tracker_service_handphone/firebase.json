@@ -1,0 +1,36 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "tracking-service-handphone",
+          "appId": "1:439308554821:android:4f83b5466932ff4ec5c92c",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "tracking-service-handphone",
+          "configurations": {
+            "android": "1:439308554821:android:4f83b5466932ff4ec5c92c",
+            "web": "1:439308554821:web:6fa34cf4b61f3581c5c92c"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
